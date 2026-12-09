@@ -1,0 +1,6 @@
+{
+  "name": "Okul Proje Asistanı",
+  "description": "Öğretmenler için TÜBİTAK 4006, Erasmus+ ve okul projelerinde adım adım onaylı hazırlık takvimi, görev dağılımı ve taslak üretim çalışma masası.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
